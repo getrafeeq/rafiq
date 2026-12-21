@@ -26,6 +26,12 @@
 | 🌙 **ختام اليوم** | ملخص للي سويته، والباقي ينتقل لبكرة. |
 | 📊 **لوحة إنجازك** | المهام المنجزة، ودقائق الشغل، وسلسلة أيامك. |
 
+<p align="center">
+  <img src="images/rafiq-plan.webp" width="32%" alt="خطة اليوم في رفيق">
+  <img src="images/rafiq-timer.webp" width="32%" alt="مؤقت التركيز ولوحة التقدم">
+  <img src="images/rafiq-review.webp" width="24%" alt="بطاقة مراجعة الشغل">
+</p>
+
 ### قبل ما تشتري
 
 - يحتاج **Claude Desktop** على ويندوز أو ماك، و**حساب Claude** خاص فيك.
