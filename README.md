@@ -5,8 +5,8 @@
 **إضافة لـ Claude Desktop ترتّب يومك، وتذكّرك بالراحة، وتراجع شغلك.**<br>
 **A Claude Desktop extension that plans your day, reminds you to take breaks, and reviews your work.**
 
-### [احصل على رفيق · 10$ مرة وحدة](https://getrafeeq.netlify.app/?ref=gh)
-[![Get Rafiq – English](https://img.shields.io/badge/Get_Rafiq-%2410_one--time-1f2937?style=for-the-badge)](https://getrafeeq.netlify.app/en/?ref=gh)
+### [احصل على رفيق · 10$ مرة وحدة](https://getrafeeq.netlify.app/?ref=gh&utm_source=github&utm_medium=referral&utm_campaign=rafiq-github&utm_content=readme-ar)
+[![Get Rafiq – English](https://img.shields.io/badge/Get_Rafiq-%2410_one--time-1f2937?style=for-the-badge)](https://getrafeeq.netlify.app/en/?ref=gh&utm_source=github&utm_medium=referral&utm_campaign=rafiq-github&utm_content=readme-en)
 
 </div>
 
@@ -42,7 +42,7 @@
 
 ### التثبيت
 
-1. اشترِ رفيق من [getrafeeq.netlify.app](https://getrafeeq.netlify.app/?ref=gh). يوصلك الملف والمفتاح على طول وعلى الإيميل.
+1. اشترِ رفيق من [getrafeeq.netlify.app](https://getrafeeq.netlify.app/?ref=gh&utm_source=github&utm_medium=referral&utm_campaign=rafiq-github&utm_content=readme-ar). يوصلك الملف والمفتاح على طول وعلى الإيميل.
 2. في Claude Desktop افتح **الإعدادات ← Extensions**، واسحب ملف `project-companion.mcpb` واضغط **Install**.
 3. افتح محادثة جديدة، والصق المفتاح واكتب: «فعّل رفيق بهذا المفتاح».
 4. اكتب: «سجّل مشروعي وسوّ لي خطة اليوم».
@@ -73,7 +73,7 @@ Too many open tabs and no idea where to start? Rafiq runs inside Claude Desktop,
 
 ### Install
 
-1. Buy Rafiq at [getrafeeq.netlify.app/en](https://getrafeeq.netlify.app/en/?ref=gh). The file and key appear on the page and in your email.
+1. Buy Rafiq at [getrafeeq.netlify.app/en](https://getrafeeq.netlify.app/en/?ref=gh&utm_source=github&utm_medium=referral&utm_campaign=rafiq-github&utm_content=readme-en). The file and key appear on the page and in your email.
 2. In Claude Desktop open **Settings → Extensions**, drag in `project-companion.mcpb`, and click **Install**.
 3. Open a new chat, paste your key and write: “Activate Rafiq with this key”.
 4. Then: “Register my project and plan my day”.
